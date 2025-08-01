@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+ <html>
+	<head> 
+        <meta http-equiv="x-ua-Compatible" content="IE=edge">
+		<meta charset="utf-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1">	
+		<title>STI Agile Portal</title>       
+		<link rel="stylesheet" href="http://code.jquery.com/mobile/1.2.1/jquery.mobile-1.2.1.min.css" />  
+		
+		<link rel="stylesheet" href="jquery.ui.datepicker.mobile.css" /> 
+  		<script src="jQuery.ui.datepicker.js"></script>
+  		<script src="jquery.ui.datepicker.mobile.js"></script>
+  				
+		<script src="http://code.jquery.com/jquery-1.8.3.min.js"></script>       
+		<script src="http://code.jquery.com/mobile/1.2.1/jquery.mobile-1.2.1.min.js"></script>	
+		
+		<script src="STIAgilePortal.js"></script>
+
+		<style>
+           #mainDiv {
+                float:left;
+                width:100%;
+                height:80%;
+            }
+            #contTable0{
+                width:100%;
+                height:100%;
+                background-color:#80ffff;
+            }
+            #contTable0-1,#contTable0-2{
+                width:100%;
+                height:160px;
+                /*height:100%;*/
+                /*background-color:#80ffff;*/
+            }
+			#contTable1-0,#div1Tab0{
+				width:100%;
+			}
+			#contTable1
+            {
+                width:100%;
+                /*height: 100%;*/
+                background-color:#2bff9f;
+                /*table-layout: fixed;*/
+                padding: 1px;
+            }
+			#loading {
+                position: fixed;
+                z-index: 400;
+                width: 10%;
+                height:10%;
+                top: 50%;
+                left: 50%;
+                color: #595758;
+                //background-color: #ffffff;
+            }
+			#lb_user1, #lb_pwd1, #user1, #pwd1, #lb_user2, #lb_pwd2, #user2, #pwd2, #lb_user3, #lb_pwd3, #user3, #pwd3
+            {
+                font-size:20px;
+                font-weight:bold;
+            }
+			#contTable1-0 td {
+                font-size:20px;
+                font-weight:bold;
+            }
+			#div1Tab0_td2 {
+                font-size:20px;
+                font-weight:bold;
+            }
+		</style>	
+				 	
+	</head> 
+	<body>     				
+		<div id="loading">
+			<Script>
+				loaderImage();
+			</Script>
+           <!-- <img src="/images/loader.gif" />-->
+        </div>
+		<div data-role=page id="main-page" data-add-back-btn=true>
+			<div data-role=content>
+                <Script>
+                    init();
+                    //logo();
+					hideLoader();
+                </Script>
+				<table border="0" id="div1Tab0">
+                        <tr>
+                            <td align="left" id="div1Tab0_td1" width="40%">
+                                <Script>
+                                    logo();
+                                </Script>
+                            </td>
+                            <td align="right" id="div1Tab0_td2" width="60%">
+                                <Script>
+                                    plmSite();
+                                </Script>                               
+                            </td>
+                        </tr> 
+                    </table>   
+				<div id="mainDiv">
+					<table id="contTable0" border="0">
+						<tr> 
+							<td width="50%">
+                                <table id="contTable0-1" border="0">
+                                    <tr> 
+										<td align="left" style="height:25px"><a href=#login1>STI ECO ECN CM Acknowledgement</a></td>
+									</tr>
+									<tr> 
+										<td align="left" style="height:25px"><a href=#login2>STI Export Bom Mfr 4 PEP</a></td>
+									</tr>
+									<tr> 
+										<td align="left" style="height:25px"><a href=#login3>STI EIME BOM Wiki Tool</a></td>
+									</tr>
+                                    <tr></tr>
+                                </table>
+                            </td>
+                            <td width="50%">
+                                <table id="contTable0-2" border="0">
+                                    <tr>
+                                        <td align="left" style="height:25px">
+                                            <script>
+                                                document.write("<a href=\"" + domain + "/AgilePAC8DCorrectiveActionReport.htm\" rel=\"external\">PAC 8D Corrective Action Report</a>");
+                                        </script>
+                                        </td>
+										
+                                    </tr>
+                                    <tr> <td align="left" style="height:25px"></td></tr>
+                                    <tr> <td align="left" style="height:25px"></td></tr>
+                                    <tr></tr>
+                                </table>    
+                            </td>    
+						</tr>
+					</table> 
+				</div>				
+			</div>
+		</div>
+        
+        <div data-role=page id="login1" data-add-back-btn=true>
+			<div data-role=content>             
+               <div>
+					<table id="contTable1-0" border="0">
+                        <tr>
+                            <td align="left"  width="40%">
+                                <Script>
+                                    logo();
+                                </Script>
+                            </td>
+                            <td align="right"  width="60%">
+								<Script>
+									plmSite1();
+                                </Script>
+                            </td>
+                        </tr>
+					</table>						
+                    <table id="contTable1" border="0">
+                        <tr>
+                            <td align="left" id="td1-1" width="40%">
+                            </td>
+                            <td align="left" id="td1-2" width="20%">
+                            </td>
+							<td align="left" width="40%">
+                            </td>
+                        </tr> 
+						<tr>
+						</tr> 
+                        <tr>
+                            <td align="right">
+                                <label for="user1" id="lb_user1">User:</label>
+                            </td>
+                            <td align="left">
+                                <select name="user1" id="user1"
+                                    data-native-menu="false" data-overlay-theme="e">
+                                    <option value="alaw">alaw</option>
+									<option value="duke">duke</option>  
+                                    <option value="eugen.lin">eugen.lin</option>                                                         
+                                </select>
+                                <!--<input type="text" name="user" id="user" value=""/>-->
+                            </td>
+							<td align="left" width="40%">
+                            </td>
+                        </tr>    
+                        <tr>
+                            <td align="right">
+                                <label for="pwd1" id="lb_pwd1">Password:</label>
+                            </td>
+                            <td align="left">
+                                <input type="password" name="pwd1" id="pwd1" value="" style="text-align:center;"/>
+                            </td>
+							<td align="left" width="40%">
+                            </td>
+                        </tr> 
+                        <tr>
+                            <td align="left">
+                            </td>
+                            <td align="center">
+                                <button data-theme="b" id="loginbt1" type="submit" data-inline="true">Login</button>
+                            </td>
+							<td align="left" width="40%">
+                            </td>
+                        </tr> 
+                    </table>
+                </div>
+			</div>
+		</div>	
+			
+		<div data-role=page id="login2" data-add-back-btn=true>
+			<div data-role=content>             
+				<div>
+					<table id="contTable1-0" border="0">
+						<tr>
+							<td align="left"  width="40%">
+								<Script>
+									logo();
+								</Script>
+							</td>
+							<td align="right"  width="60%">
+								<Script>
+									plmSite2();
+								</Script>
+							</td>
+						</tr>
+					</table>						
+					<table id="contTable1" border="0">
+						<tr>
+							<td align="left" id="td1-1" width="40%">
+							</td>
+							<td align="left" id="td1-2" width="20%">
+							</td>
+							<td align="left" width="40%">
+							</td>
+						</tr> 
+						<tr>
+						</tr> 
+						<tr>
+							<td align="right">
+								<label for="user2" id="lb_user2">User:</label>
+							</td>
+							<td align="left">
+								<select name="user2" id="user2"
+									data-native-menu="false" data-overlay-theme="e">
+									<option value="vcombs">vcombs</option>	
+									<option value="jmcguire">jmcguire</option> 	
+                                    <option value="epicton">epicton</option> 
+									<option value="nicole.gill">nicole.gill</option> 	
+									<option value="duke">duke</option> 									                        
+									<option value="eugen.lin">eugen.lin</option>                               
+								</select>
+								<!--<input type="text" name="user" id="user" value=""/>-->
+							</td>
+							<td align="left" width="40%">
+							</td>
+						</tr>    
+						<tr>
+							<td align="right">
+								<label for="pwd2" id="lb_pwd2">Password:</label>
+							</td>
+							<td align="left">
+								<input type="password" name="pwd2" id="pwd2" value="" style="text-align:center;"/>
+							</td>
+							<td align="left" width="40%">
+							</td>
+						</tr> 
+						<tr>
+							<td align="left">
+							</td>
+							<td align="center">
+								<button data-theme="b" id="loginbt2" type="submit" data-inline="true">Login</button>
+							</td>
+							<td align="left" width="40%">
+							</td>
+						</tr> 
+					</table>
+				</div>
+			</div>				
+		</div>
+		<div data-role=page id="login3" data-add-back-btn=true>
+			<div data-role=content>             
+				<div>
+					<table id="contTable1-0" border="0">
+						<tr>
+							<td align="left"  width="40%">
+								<Script>
+									logo();
+								</Script>
+							</td>
+							<td align="right"  width="60%">
+								<Script>
+									plmSite3();
+								</Script>
+							</td>
+						</tr>
+					</table>						
+					<table id="contTable1" border="0">
+						<tr>
+							<td align="left" id="td1-1" width="40%">
+							</td>
+							<td align="left" id="td1-2" width="20%">
+							</td>
+							<td align="left" width="40%">
+							</td>
+						</tr> 
+						<tr>
+						</tr> 
+						<tr>
+							<td align="right">
+								<label for="user3" id="lb_user3">User:</label>
+							</td>
+							<td align="left">
+								<select name="user3" id="user3"
+									data-native-menu="false" data-overlay-theme="e">
+									<option value="vcombs">vcombs</option>	
+									<option value="jmcguire">jmcguire</option>
+                                    <option value="epicton">epicton</option>
+									<option value="nicole.gill">nicole.gill</option> 									
+									<option value="duke">duke</option>
+									<option value="duke">alex</option>
+									<option value="duke">ken.ho</option>
+									<option value="eugen.lin">eugen.lin</option>									
+								</select>
+								<!--<input type="text" name="user" id="user" value=""/>-->
+							</td>
+							<td align="left" width="40%">
+							</td>
+						</tr>    
+						<tr>
+							<td align="right">
+								<label for="pwd3" id="lb_pwd3">Password:</label>
+							</td>
+							<td align="left">
+								<input type="password" name="pwd3" id="pwd3" value="" style="text-align:center;"/>
+							</td>
+							<td align="left" width="40%">
+							</td>
+						</tr> 
+						<tr>
+							<td align="left">
+							</td>
+							<td align="center">
+								<button data-theme="b" id="loginbt3" type="submit" data-inline="true">Login</button>
+							</td>
+							<td align="left" width="40%">
+							</td>
+						</tr> 
+					</table>
+				</div>
+			</div>				
+		</div>
+		
+	</body> 
+</html> 

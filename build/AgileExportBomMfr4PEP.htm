@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+ <html>
+	<head>  
+        <meta http-equiv="x-ua-Compatible" content="IE=edge">
+		<meta charset="utf-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1">	
+		<title>Export Bom Mfr 4 PEP</title>       
+		<link rel="stylesheet" href="http://code.jquery.com/mobile/1.2.1/jquery.mobile-1.2.1.min.css" />  
+		
+		<link rel="stylesheet" href="jquery.ui.datepicker.mobile.css" /> 
+  		<script src="jQuery.ui.datepicker.js"></script>
+  		<script src="jquery.ui.datepicker.mobile.js"></script>
+  				
+		<script src="http://code.jquery.com/jquery-1.8.3.min.js"></script>       
+		<script src="http://code.jquery.com/mobile/1.2.1/jquery.mobile-1.2.1.min.js"></script>	
+		
+		<script src="AgileExportBomMfr4PEP.js"></script>
+
+		<style>
+            #mainDiv1 {
+                float:left;
+                width:100%;
+                height:80%;
+            }            
+            #div1Tab0{
+                width:100%;
+                height:100%;
+            }
+            #div1Tab0 td {
+                font-size:20px;
+                font-weight:bold;
+            }
+            
+            #div2Tab0
+            {
+                width:100%;
+                height: 100%;
+                background-color:#2bff9f;
+                table-layout: fixed;
+                padding: 1px;
+            }
+            #div3Tab0
+            {
+                width:100%;
+                height: 100%;
+                //background-color:#2bff9f;
+                table-layout: fixed;
+            }
+            #lb_partNo, #partNo
+            {
+                font-size:20px;
+                font-weight:bold;
+            }
+            
+            #inform{
+                height:80px;
+                font-size:12px;
+                font-weight:bold;
+            }
+			#loading {
+                position: fixed;
+                z-index: 400;
+                width: 10%;
+                height:10%;
+                top: 50%;
+                left: 50%;
+                color: #595758;
+                /*background-color: #ffffff;*/
+            }
+		</style>	
+				 	
+	</head> 
+	<body>  
+		<div id="loading">
+			<Script>
+				loaderImage();
+			</Script>
+        </div>
+		<div data-role=page id="main-page" data-add-back-btn=true>
+			<!--<div data-role=header data-theme="e">
+				<h1>PTNG Generator</h1>							
+			</div>-->
+			<div data-role=content>
+                <Script>
+                    init();
+					hideLoader();
+                </Script>
+                <div id="mainDiv1">
+                    <table border="0" id="div1Tab0">
+                        <tr>
+                            <td align="left" id="div1Tab0_td1" width="40%">
+                                <Script>
+                                    logo();
+                                </Script>
+                            </td>
+                            <td align="right" id="div1Tab0_td2" width="60%">
+                                <Script>
+                                    plmSite();
+                                </Script>                               
+                            </td>
+                        </tr> 
+                    </table>             
+                </div>
+                <div id="mainDiv2">
+                    <table border="0" id="div2Tab0">
+                         <tr>
+                           <td align="right" width="40%">
+                                <label for="partNo" id="lb_partNo">Part Number</label>
+                            </td>
+                            <td align="left" width="30%">
+                                <input type="text" name="partNo" id="partNo" value=""/>
+                            </td>
+                             <td align="right" width="30%">
+								<a href="http://rdserver.raritan.com/index.php?title=Report_-_STI_Export_Bom_Mfr_4_PEP">Report STI_Export_Bom_Mfr_4_PEP</a>
+					
+                             </td>
+                         </tr>
+                         <tr>
+                             <td align="left" width="40%">
+                            </td>
+                            <td align="left" width="30%">
+                                <button  data-theme="b" id="submit" type="submit" data-inline="true">    Submit    </button>
+                            </td>
+                             <td align="center" width="30%">
+                                  
+                            </td>
+
+                        </tr>
+                    </table>                    
+                </div>
+                <div id="mainDiv3">
+                    <table border="0" id="div3Tab0">
+                        <tr>
+                            <td align="left">
+                                <textarea name="inform" id="inform"></textarea>
+                            </td>
+                        </tr>
+                    </table>                                                                                
+                </div>	
+                <div id="mainDiv4">
+                    <table border="0" id="div4Tab0">
+                        <tr>
+                            <td align="left" width="20%">
+                                <button data-theme="b" id="backbn" type="submit" data-inline="true">Back to Home Page</button>
+                            </td>
+                            <td  width="80%">
+                            </td>
+                        </tr>
+                    </table>                                                                                
+                </div>	
+			</div>
+           <!-- <div data-role="footer" data-theme="e">             
+				<h1>PTNG Generator</h1>									
+			</div> -->
+
+		</div>
+		
+	</body> 
+</html> 
